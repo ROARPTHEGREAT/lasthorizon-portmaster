@@ -1,0 +1,40 @@
+{
+  "version": 4,
+  "name": "lasthorizon.zip",
+  "items": [
+    "Last Horizon.sh",
+    "lasthorizon/"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Last Horizon",
+    "porter": [
+      "Custom RG34XXSP Port"
+    ],
+    "desc": "Pilot the last vessel of a fallen civilization across the vast, uncharted reaches of space in search of a new habitable world. Carefully balance fuel, oxygen, and hull integrity while landing on planets to harvest resources and evade hostile alien forces.",
+    "desc_md": null,
+    "inst": "Create lasthorizon.port from your own Last Horizon v1.2.0 arm64 APK (see lasthorizon.md), put it in ports/lasthorizon, then launch. On cbepx-me StockOS MOD, v3.9.8 or newer is recommended.",
+    "inst_md": null,
+    "genres": [
+      "action",
+      "adventure",
+      "arcade"
+    ],
+    "image": null,
+    "rtr": false,
+    "exp": false,
+    "runtime": [],
+    "store": [
+      {
+        "name": "Steam",
+        "url": "https://store.steampowered.com/app/394220/Last_Horizon/"
+      }
+    ],
+    "availability": "paid",
+    "reqs": [],
+    "arch": [
+      "aarch64"
+    ],
+    "min_glibc": "2.27"
+  }
+}

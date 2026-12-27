@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Last Horizon.sh</path>
+    <name>Last Horizon</name>
+    <desc>Pilot the last vessel of a fallen civilization across the vast, uncharted reaches of space in search of a new habitable world. Carefully balance fuel, oxygen, and hull integrity while landing on planets to harvest resources and evade hostile alien forces.</desc>
+    <releasedate>20151118T000000</releasedate>
+    <developer>Pixeljam</developer>
+    <publisher>Noodlecake Studios</publisher>
+    <genre>Action, Arcade, Exploration</genre>
+  </game>
+</gameList>

@@ -1,0 +1,11 @@
+{
+  "save_dir": "saves",
+  "apk_path": "lasthorizon.port",
+  "show_cursor": false,
+  "disable_controller": true,
+  "disable_depth": false,
+  "disable_extensions": true,
+  "disable_joystick": true,
+  "disable_rumble": true,
+  "force_platform": "os_linux"
+}

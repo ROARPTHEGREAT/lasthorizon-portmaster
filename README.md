@@ -12,7 +12,7 @@ A [PortMaster](https://portmaster.games) port by [ROARPTHEGREAT](https://github.
 
 <a href="https://store.steampowered.com/app/394220/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/394220/header.jpg" alt="Last Horizon banner" width="460"></a>
 
-[**Download**](https://github.com/ROARPTHEGREAT/lasthorizon-portmaster/releases/latest) &nbsp;·&nbsp; [**Install**](#install) &nbsp;·&nbsp; [**Report a problem**](https://github.com/ROARPTHEGREAT/lasthorizon-portmaster/issues) &nbsp;·&nbsp; [**More ports**](#more-ports)
+[**Download**](https://github.com/ROARPTHEGREAT/lasthorizon-portmaster/releases/latest) &nbsp;·&nbsp; [**Install**](#install) &nbsp;·&nbsp; [**Wiki guide**](https://github.com/ROARPTHEGREAT/ROARPTHEGREAT/wiki/Last-Horizon) &nbsp;·&nbsp; [**Report a problem**](https://github.com/ROARPTHEGREAT/lasthorizon-portmaster/issues) &nbsp;·&nbsp; [**More ports**](#more-ports)
 
 </div>
 
